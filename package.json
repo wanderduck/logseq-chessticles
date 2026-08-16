@@ -1,0 +1,48 @@
+{
+  "name": "logseq-chessticles",
+  "version": "1.0.0",
+  "description": "Render custom chessboards and pieces in your Logseq documents",
+  "keywords": [
+    "logseq",
+    "plugin",
+    "chess"
+  ],
+  "author": "Wanderduck",
+  "license": "MIT",
+  "logseq": {
+    "id": "logseq-chessticles",
+    "main": "dist/index.html",
+    "icon": "./icon.png",
+    "title": "Logseq Chessticles"
+  },
+  "dependencies": {
+    "@logseq/libs": "^0.0.15",
+    "chess.js": "^1.0.0-beta.6",
+    "jotai": "^2.2.2",
+    "react": "17.0.2",
+    "react-chessboard": "^4.0.1",
+    "react-icons": "^4.10.1"
+  },
+  "devDependencies": {
+    "@semantic-release/changelog": "^6.0.3",
+    "@semantic-release/commit-analyzer": "^10.0.1",
+    "@semantic-release/exec": "^6.0.3",
+    "@semantic-release/git": "^10.0.1",
+    "@types/react": "^17.0.39",
+    "conventional-changelog-conventionalcommits": "^6.1.0",
+    "parcel": "latest",
+    "prettier": "3.0.0",
+    "semantic-release": "^21.0.7"
+  },
+  "alias": {
+    "react/jsx-dev-runtime": "./node_modules/react/jsx-dev-runtime.js",
+    "react/jsx-runtime": "./node_modules/react/jsx-runtime.js",
+    "react": "./src/shims/React.ts",
+    "react-dom": "./src/shims/ReactDOM.ts"
+  },
+  "scripts": {
+    "dev": "parcel serve ./index.html --public-url ./ --no-hmr",
+    "build": "parcel build ./index.html --public-url .",
+    "fix": "prettier . --write"
+  }
+}
