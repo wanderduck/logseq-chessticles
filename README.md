@@ -74,9 +74,6 @@ startFrom: last
 | **size**        | Board width/height size in pixels or percents                      | `400`, `50%`              | 280 pixels, overridable in plugin settings |
 | **orientation** | Which side should be at the bottom of the board                    | `white` / `black`         | `white`                                    |
 
-## Support
-
-<a href="https://www.buymeacoffee.com/reight"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=&slug=reight&button_colour=40DCA5&font_colour=ffffff&font_family=Lato&outline_colour=000000&coffee_colour=FFDD00" /></a>
 
 ## Inspired by
 
